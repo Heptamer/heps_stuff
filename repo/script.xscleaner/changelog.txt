@@ -1,3 +1,7 @@
+v1.4.1 (2026-11-25)
+- Fix: The textures database is now detected from the Kodi version (Kodi 22 uses Textures14.db) with a glob fallback — texture database rebuild and thumbnail cleanup work again on Kodi 22 and newer
+- Fix: Die Textures-Datenbank wird jetzt anhand der Kodi-Version erkannt (Kodi 22 nutzt Textures14.db) mit Glob-Fallback — Textures-Neuaufbau und Thumbnail-Bereinigung funktionieren unter Kodi 22 und neuer wieder
+
 v1.4.0 (2026-08-14)
 - Change: Confirmed catch-up backups (missed scheduled backups) now run in the background instead of blocking the UI with a progress dialog — a banner announces start and completion, and Kodi stays fully usable while the backup runs; the missed-backup dialog now mentions that the backup runs in the background
 - Change: Bestätigte Nachhol-Backups (verpasste geplante Backups) laufen jetzt im Hintergrund statt die Oberfläche mit einem Fortschrittsdialog zu blockieren — ein Banner kündigt Start und Abschluss an, und Kodi bleibt während des Backups voll bedienbar; der Dialog für verpasste Backups weist jetzt darauf hin, dass das Backup im Hintergrund läuft
