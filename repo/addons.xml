@@ -295,7 +295,7 @@ v0.1.0 - Erste Version: API-Client, Scrobbling, Gesehen-/Bewertungs-Sync, Merkli
     </extension>
 </addon>
 
-<addon id="script.xscleaner" name="xSCleaner" version="1.4.1" provider-name="xS-Team">
+<addon id="script.xscleaner" name="xSCleaner" version="1.4.3" provider-name="xS-Team">
   <requires>
     <import addon="xbmc.python" version="3.0.0" />
   </requires>
@@ -314,7 +314,13 @@ v0.1.0 - Erste Version: API-Client, Scrobbling, Gesehen-/Bewertungs-Sync, Merkli
     <platform>all</platform>
     <license>GPL-2.0-or-later</license>
     <source>https://github.com/xscleaner/script.xscleaner</source>
-    <news>v1.4.1
+    <news>v1.4.3
+- New: TMDBHelper cache database cleanup now covers the current database layout (versioned database folders such as database_07 and current TMDBHelper database files such as ItemDetails.db, Tmd.db, TMDb.db, ItemBuilder.db, TraktAPI.db)
+- New: Die TMDBHelper-Cache-Datenbankbereinigung berücksichtigt jetzt das aktuelle Datenbanklayout (versionierte Datenbankordner wie database_07 sowie aktuelle TMDBHelper-Datenbankdateien wie ItemDetails.db, Tmd.db, TMDb.db, ItemBuilder.db, TraktAPI.db)
+v1.4.2
+- New: The ViewModes database is now included in the Database Optimize feature — orphaned entries are cleaned up and the database is vacuumed via the existing VACUUM / Orphan Cleanup actions (controlled by the existing database settings)
+- New: Die ViewModes-Datenbank wird jetzt in die Datenbank-Optimierung einbezogen — verwaiste Einträge werden bereinigt und die Datenbank wird per VACUUM verkleinert (über die bestehenden Aktionen „VACUUM" / „Verwaiste DB-Einträge bereinigen", steuerbar über die bestehenden Datenbank-Einstellungen)
+v1.4.1
 - Fix: The textures database is now detected from the Kodi version (Kodi 22 uses Textures14.db) with a glob fallback — texture database rebuild and thumbnail cleanup work again on Kodi 22 and newer
 - Fix: Die Textures-Datenbank wird jetzt anhand der Kodi-Version erkannt (Kodi 22 nutzt Textures14.db) mit Glob-Fallback — Textures-Neuaufbau und Thumbnail-Bereinigung funktionieren unter Kodi 22 und neuer wieder
 v1.4.0
