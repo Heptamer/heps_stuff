@@ -1,3 +1,7 @@
+v1.4.4 (2026-12-01)
+- Fix: Backup and restore now work with the English Kodi interface as well — the progress and restore messages no longer contain unused placeholders that caused an IndexError
+- Fix: Backup und Wiederherstellung funktionieren jetzt auch mit englischer Kodi-Oberfläche — die Fortschritts- und Wiederherstellungsmeldungen enthalten keine ungenutzten Platzhalter mehr, die einen IndexError auslösten
+
 v1.4.3 (2026-11-27)
 - New: TMDBHelper cache database cleanup now covers the current database layout (versioned database folders such as database_07 and current TMDBHelper database files such as ItemDetails.db, Tmd.db, TMDb.db, ItemBuilder.db, TraktAPI.db)
 - New: Die TMDBHelper-Cache-Datenbankbereinigung berücksichtigt jetzt das aktuelle Datenbanklayout (versionierte Datenbankordner wie database_07 sowie aktuelle TMDBHelper-Datenbankdateien wie ItemDetails.db, Tmd.db, TMDb.db, ItemBuilder.db, TraktAPI.db)
